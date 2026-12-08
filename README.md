@@ -6,18 +6,41 @@ Plan and follow **Craftsman’s Writ** deliveries in **WoW Forever**. Choose wri
 
 ![The in-game Writ Compass planner displaying an Eastern Kingdoms route and the materials missing from bags](docs/guild-test/images/route-supplies.jpg)
 
+*Route Supplies lists what’s missing from your bags for the remaining stops. Click **Shopping list** to copy the items you still need.*
+
 ## Start your first trip
 
 1. Extract the release ZIP into `_forever_/Interface/AddOns/`. You should end up with `AddOns/WritCompass/WritCompass.toc`.
 2. Restart WoW Forever, enable **Writ Compass** at character selection, and type **`/writ`** in game.
 3. Choose **Catalog → My Writs**, check the deliveries you want, and click **Start Route**. Left-click the compass for stop details. Right-click it to open the planner.
 
-## What to try
+## Feature gallery
 
-- **Plan around your bags.** Sort suggested destinations by reputation or estimated supply cost. Check several and click **Apply** to add them to your plan.
-- **Find the recipient.** Click a catalog spyglass to inspect a turn-in or open the full-screen zone map to see your route. The catalog contains 150 writs across 30 known turn-in zones. Two writs still have unresolved destinations.
-- **Shop for the trip.** From the HUD, choose **Planner → View Route Supplies**. The shopping list shows the shortfall for the remaining stops.
-- **Follow the compass.** The stop card shows the delivery item in green when packed and red when short. The waypoint arrow updates as you turn. Turning in the quest advances the trip.
+### Pick writs and inspect a turn-in
+
+Filter the **Catalog** by zone or travel grade. Check a writ to add it to your plan, or click its spyglass to inspect the recipient on the in-game map.
+
+![In-game catalog showing Elixir of Ogre’s Strength selected, with the spyglass beside its checkbox](docs/guild-test/images/catalog.jpg)
+
+### Compare suggested routes
+
+See the reputation gain and estimated missing-supply cost side by side. Choose **Most reputation** or **Lowest supply cost**, check the destinations you want, then click **Apply**.
+
+![In-game Suggestions list comparing Thorium Point, Booty Bay, and other destinations by reputation and supply cost](docs/guild-test/images/suggestions.jpg)
+
+### Read the active itinerary
+
+The highlighted row is your next delivery. The numbered pins and dashed line show the order of visits. Here, the first stop is the Webbed Mudsnout Gnoll in Hillsbrad Foothills.
+
+![Delivery list and route map details from the same in-game itinerary, with stop one highlighted and its pin shown in green](docs/guild-test/images/active-itinerary.jpg)
+
+### Follow the Expedition Seal compass
+
+Left-click the compass to see the recipient, delivery item, coordinates, and remaining reputation. The item name turns red when you’re short and green when it’s packed. The arrow gives your bearing and distance.
+
+![Expedition Seal stop card for Caretaker Alen with the missing Goblin Jumper Cables XL in red and the waypoint arrow below](docs/guild-test/images/stop-card.png)
+
+*This HUD preview uses the installed artwork. The planner pictures above are in-game captures.*
 
 ## Compatibility and testing
 
